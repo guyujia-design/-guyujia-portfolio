@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>辜宇嘉 · 设计作品集</title>
+<meta name="description" content="辜宇嘉个人作品集。浏览云台道韵、柒柒、编与宜宾酒庄等作品，查看场地研究、方案推演、竞赛展板及视频。">
+<meta name="theme-color" content="#e3e1dc">
+<link rel="canonical" href="https://guyujia-design.github.io/-guyujia-portfolio/">
+<meta property="og:url" content="https://guyujia-design.github.io/-guyujia-portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="辜宇嘉 · 设计作品集">
+<meta property="og:description" content="从宜宾的江面和竹编，到三台的山水与火龙。探索辜宇嘉的设计作品与创作过程。">
+<meta property="og:image" content="https://guyujia-design.github.io/-guyujia-portfolio/assets/yuntai-golden-trail.webp">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta property="og:image:alt" content="云台道韵 · 金色凌云步道沿溪穿过青绿梯田，通向游客中心">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/content.js"></script>
+<script defer src="assets/gallery.js"></script>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="prev" viewBox="0 0 24 24"><path d="M14.7 5.8 8.5 12l6.2 6.2"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="m9.3 5.8 6.2 6.2-6.2 6.2"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+ <symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 2.8 7v10L12 22l9.2-5V7L12 2Zm0 10L2.8 7m9.2 5 9.2-5M12 12v10"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h8.5v8.5H2zM13.5 2H22v8.5h-8.5zM2 13.5h8.5V22H2zM13.5 13.5H22V22h-8.5z"/></symbol>
+</svg>
+<header class="mast">
+ <button class="brand" aria-label="回到第一件作品"><img alt="" src="assets/mark.svg"><span><b></b><small></small></span></button>
+ <nav aria-label="主导航">
+  <a class="openPDF" target="_blank" rel="noopener" href="portfolio.pdf" aria-label="打开 16 页精选作品集 PDF">作品集 PDF ↗</a>
+  <button id="about">关于我</button>
+  <button id="contact">联系我</button>
+  <button class="capsule" id="archive"><svg><use href="#grid"/></svg>全部作品</button>
+ </nav>
+</header>
+<main id="hall" aria-label="设计作品展厅" aria-roledescription="轮播展厅">
+ <div class="wall" aria-hidden="true"></div>
+ <div class="base" aria-hidden="true"></div>
+ <div class="ground" aria-hidden="true"><div class="stone"></div><div id="joints"></div></div>
+ <div class="corner" aria-hidden="true"><div></div></div>
+ <div id="rail"></div>
+</main>
+<footer id="controls">
+ <div class="hint"><svg aria-hidden="true" width="17" height="24" viewBox="0 0 17 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1.25" y="1.25" width="14.5" height="21.5" rx="7.25"/><path class="wheel" stroke-linecap="round" d="M8.5 6v3"/></svg><span>滚动切换作品</span></div>
+ <div class="dial">
+  <button class="circle" id="back" aria-label="上一件作品"><svg><use href="#prev"/></svg></button>
+  <div id="tabs" aria-label="切换展品"></div>
+  <button class="circle" id="forward" aria-label="下一件作品"><svg><use href="#next"/></svg></button>
+ </div>
+ <div class="status" aria-live="polite"><b id="current">01</b><em>/</em><span id="total">03</span></div>
+</footer>
+<dialog id="panel" aria-labelledby="panelTitle">
+ <div class="paper">
+  <header class="toolbar"><button id="return"><svg><use href="#prev"/></svg><span>返回展厅</span></button><nav id="chapters" aria-label="项目章节"></nav><button class="circle" id="close" aria-label="关闭"><svg><use href="#x"/></svg></button><i id="reading"></i></header>
+  <div id="inside"></div>
+ </div>
+</dialog>
+<dialog id="zoom" aria-label="图片浏览">
+ <div class="zoomStage"><img alt="" draggable="false"></div>
+ <div class="zoomTools"><button class="circle" id="smaller" aria-label="缩小"><svg><use href="#minus"/></svg></button><button class="circle" id="larger" aria-label="放大"><svg><use href="#plus"/></svg></button><button class="circle" id="endZoom" aria-label="关闭大图"><svg><use href="#x"/></svg></button></div>
+ <button class="circle" id="prevImage" aria-label="上一张图片"><svg><use href="#prev"/></svg></button>
+ <button class="circle" id="nextImage" aria-label="下一张图片"><svg><use href="#next"/></svg></button>
+ <div class="zoomCap"></div>
+</dialog>
+<dialog id="residence" aria-label="共生空间 · 栖光 3D 全屋漫游">
+ <div class="residenceWait">
+  <span role="status">正在载入栖光全屋模型…</span>
+  <button type="button" class="capsule" id="cancelResidence">返回作品</button>
+ </div>
+</dialog>
+<noscript>请启用 JavaScript 来浏览互动展厅。</noscript>
+</body>
+</html>
